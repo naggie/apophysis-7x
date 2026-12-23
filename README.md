@@ -18,3 +18,13 @@ http://www.indyproject.org/
 
 ### Portable Network Graphics Delphi
 http://pngdelphi.sourceforge.net/
+
+## Nix
+
+Fork of https://codeberg.org/xyrus02/apophysis-7x. `flake.nix` packages upstream's prebuilt 7X.15D release (64-bit) to run under wine, since the source needs Delphi XE2 and TMS Scripter Studio, which don't run on Linux.
+
+```bash
+nix run github:naggie/apophysis-7x
+```
+
+The wine prefix lives in `$XDG_DATA_HOME/apophysis-7x/wine` (default `~/.local/share/apophysis-7x/wine`).
